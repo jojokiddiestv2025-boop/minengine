@@ -1,0 +1,8 @@
+{
+  "name": "MinEngine Visual Studio",
+  "description": "A production-grade Scratch-like visual programming platform with community sharing, custom .minengine format, and an admin UI visual editor.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
